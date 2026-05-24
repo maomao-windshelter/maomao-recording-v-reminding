@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maomao-windshelter.github.io/maomao-recording-v-reminding/sitemap.xml
